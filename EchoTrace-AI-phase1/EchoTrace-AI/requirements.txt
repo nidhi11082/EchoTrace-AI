@@ -1,0 +1,15 @@
+# Tested target: Python 3.12, 64-bit
+numpy>=2.0,<2.5
+pandas>=2.2,<3.0
+scipy>=1.13
+librosa>=0.11,<0.12
+soundfile>=0.13
+scikit-learn>=1.6,<1.9
+xgboost>=3.0,<4.0
+shap>=0.48,<0.52
+torch>=2.8,<3.0
+streamlit>=1.50,<2.0
+plotly>=6.0,<7.0
+matplotlib>=3.9,<4.0
+reportlab>=4.4,<5.0
+joblib>=1.4
